@@ -1,4 +1,4 @@
-# Java Internship Task 3 – Student Result System
+# Java Internship Task 3 – Student Result System using java 
 
 ## Task Title
 Control Flow Based Student Result Processing System
@@ -23,7 +23,7 @@ if-else and switch statements, and supports multiple student entries using loops
 
 ## How to Run
 1. Compile: `javac StudentResultSystem.java`
-2. Run: `java StudentResultSystem`
+2. Run:`java StudentResultSystem`
 
 ## Outcome
 Improved understanding of Java control flow and structured programming.
